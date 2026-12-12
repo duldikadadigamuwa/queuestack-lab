@@ -1,0 +1,47 @@
+# Dependencies, generated files, and test artifacts
+node_modules/
+dist/
+build/
+coverage/
+.cache/
+.vite/
+.playwright/
+playwright/.cache/
+playwright-report/
+test-results/
+*.tsbuildinfo
+*.log
+
+# Local environment and credentials
+.env
+.env.*
+*.env
+*.env.*
+.dev.vars
+.dev.vars.*
+.npmrc
+.netrc
+.ssh/
+.aws/
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+credentials*.json
+secrets*.json
+
+# Local tools and operating-system files
+.agents/
+.codex/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+node_modules/
+dist/
+.env
+.env.*
+.vite/
+*.log
